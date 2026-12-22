@@ -1,0 +1,55 @@
+{
+  "upload_type": "software",
+  "access_right": "open",
+  "grants": [
+    {
+      "id": "10.13039/100000001::2126148"
+    }
+  ],
+  "keywords": [
+    "Named Data Networking",
+    "NDN",
+    "information-centric networking"
+  ],
+  "title": "ndn-hydra: A Federated Data Repository over Named Data Networking",
+  "description": "Source code for Hydra, a federated, decentralized data repository built on Named Data Networking (NDN). Storage nodes contributed by different organizations form a loose federation. Files are named, signed and replicated across nodes using a locally computed favor score, with failure detection and automatic re-replication. Developed at the NGIN Lab, Tennessee Technological University, with support from NSF award 2126148.",
+  "license": "Apache-2.0",
+  "creators": [
+    {
+      "name": "Porteiro, Gabriel",
+      "affiliation": "Tennessee Technological University"
+    },
+    {
+      "name": "Timilsina, Sankalpa",
+      "affiliation": "Tennessee Technological University"
+    },
+    {
+      "name": "Zhong, Zixuan",
+      "affiliation": "Tennessee Technological University"
+    },
+    {
+      "name": "Mynatt, Nick",
+      "affiliation": "Tennessee Technological University"
+    },
+    {
+      "name": "Achee, Daniel",
+      "affiliation": "Tennessee Technological University"
+    },
+    {
+      "name": "Yu, Tianyuan",
+      "affiliation": "University of California, Los Angeles"
+    },
+    {
+      "name": "Shannigrahi, Susmit",
+      "affiliation": "Tennessee Technological University"
+    },
+    {
+      "name": "Patil, Varun",
+      "affiliation": "University of California, Los Angeles"
+    },
+    {
+      "name": "Ai, Xusheng",
+      "affiliation": "Tennessee Technological University"
+    }
+  ]
+}
